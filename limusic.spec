@@ -27,6 +27,7 @@ rpm2cpio %{SOURCE0} | (cd %{buildroot} && cpio -idm)
 
 %files
 /usr/bin/limusic-app
+/usr/lib/limusic/
 /usr/share/applications/*
 /usr/share/icons/hicolor/*/apps/limusic-app.png
 
