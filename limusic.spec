@@ -23,13 +23,14 @@ Limusic is a desktop YouTube Music client written with Tauri, Rust and SvelteKit
 %install
 rm -rf %{buildroot}
 mkdir -p %{buildroot}
-rpm2cpio %{SOURCE0} | (cd %{buildroot} && cpio -idm)
+rpm2cpio %{SOURCE0} | (cd %{buildroot} && cpio -idmv)
 
 %files
 /usr/bin/limusic-app
-/usr/lib/limusic/
+/usr/bin/limusic-native
+/usr/lib/limusic-native/
 /usr/share/applications/*
-/usr/share/icons/hicolor/*/apps/limusic-app.png
+/usr/share/icons/hicolor/*/apps/limusic-native.png
 
 %changelog
 * CHANGELOG_DATE_PLACEHOLDER Oguz <oguzkarayemis@gmail.com> - %{limusic_version}-1
